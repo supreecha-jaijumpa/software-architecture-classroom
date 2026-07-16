@@ -44,7 +44,7 @@
 - [ ] 30-day streak 🏆
 
 ### Learning Progress
-- [ ] First exercise completed
+- [ ] First topic passed
 - [ ] First module unlocked
 - [ ] Phase 1A complete
 - [ ] Year 1 complete
